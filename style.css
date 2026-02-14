@@ -1,0 +1,133 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background-color: #f3e6d8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 80px 20px;
+}
+
+.container {
+  width: 740px;
+  background-color: #ffffff;
+  border-radius: 18px;
+  padding: 40px;
+}
+
+.recipe-info img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+h1, h2{
+  font-family: "Young Serif", serif;
+}
+
+.recipe-info h1 {
+  font-weight: 500;
+  margin:24px 0 16px;
+  font-size: 40px;
+}
+
+h2 {
+  color: #854632;
+  font-weight: 400;
+  font-size: 28px;
+  margin-bottom: 16px;
+}
+
+p {
+  color: #5f574e;
+  line-height: 1.6;
+}
+
+.prepare-time {
+  background-color: #fff5fa;
+  padding: 20px;
+  border-radius: 12px;
+  margin: 32px 0;
+}
+
+.prepare-time h3 {
+  color: #7b284f;
+  margin-bottom: 12px;
+  font-size: 20px;
+}
+
+.prepare-time ul {
+  margin-left: 22px;
+}
+
+.prepare-time li {
+  margin-bottom: 8px;
+}
+
+.prepare-time li span {
+  font-weight: 700;
+}
+
+.ingredients,
+.instructions,
+.nutrition,
+.table {
+  margin-top: 32px;
+}
+
+ul, li {
+  padding-left: 22px;
+}
+
+li {
+  margin-bottom: 10px;
+  color: #5f574e;
+}
+
+li::marker {
+  color: #854632;
+  font-weight: 700;
+}
+
+.instructions li span {
+  font-weight: 700;
+}
+
+hr {
+  border: none;
+  height: 1px;
+  background-color: #e4ded8;
+  margin: 28px 0;
+}
+
+.nutrition p {
+  margin-bottom: 20px;
+}
+
+.nutritional-values {
+  margin-top: 10px;
+}
+
+.nutritional-values .row {
+  display: flex;
+  justify-content:space-between;
+  align-items: center;
+  padding: 14px 0;
+  border-bottom: 1px solid #e4ded8;
+}
+
+.nutritional-values .row span:first-child {
+  padding-left: 30px;
+  color: #5f574e;
+}
+
+.nutritional-values .value {
+  padding-right: 40%;
+  color: #854632;
+  font-weight: 700;
+}
